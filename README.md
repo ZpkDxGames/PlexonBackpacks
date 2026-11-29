@@ -1,5 +1,9 @@
 # PlexonBackpacks
 
+For a current install, see the [2.0.0 release](https://github.com/ZpkDxGames/PlexonBackpacks/releases/tag/v2.0.0) for the JAR, checksum, and notes on storage and migration. The [main branch](https://github.com/ZpkDxGames/PlexonBackpacks/tree/main) contains the current implementation.
+
+The rest of this README documents the 1.0.0 beta source on this branch. Use the 2.0.0 release notes when upgrading.
+
 PlexonBackpacks is a lightweight, standalone tiered-backpack plugin for
 Paper 26.2. Every backpack is a custom player-head item with its own persistent storage ID.
 ## Included in 1.0.0
